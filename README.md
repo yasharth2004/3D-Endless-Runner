@@ -23,6 +23,17 @@ The game begins in a paused or ready state with the player hidden or inactive an
 
 The overall design is intentionally simple and direct, making it a strong base for further expansion with features like lane switching, power-ups, increasing difficulty, better HUDs, animations, sound effects, and high score tracking.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td><img src="Screenshots/img11.jpeg" width="300"/></td>
+    <td><img src="Screenshots/img12.jpeg" width="300"/></td>
+    <td><img src="Screenshots/img13.jpeg" width="300"/></td>
+  </tr>
+</table>
+
+
 ## Core Features
 
 ### Endless Runner Loop
