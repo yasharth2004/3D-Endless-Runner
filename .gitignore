@@ -1,0 +1,41 @@
+# Unity generated folders
+Library/
+Temp/
+Logs/
+UserSettings/
+Obj/
+Build/
+Builds/
+
+# Unity crash logs and local metadata
+sysinfo.txt
+*.stackdump
+mono_crash.*.json
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Auto-generated Unity project files
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.aab
+
+# Addressables / build cache
+GeneratedAssets/
